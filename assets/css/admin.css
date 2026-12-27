@@ -1,0 +1,40 @@
+.megv-mg-row {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	margin: 0 0 12px;
+	padding: 4px 12px;
+	min-width: 0;
+}
+
+.megv-mg-row legend {
+	font-weight: 600;
+	padding: 0 4px;
+}
+
+.megv-mg-row label,
+.megv-mg-label {
+	display: block;
+	margin-bottom: 2px;
+}
+
+.megv-mg-row input[type="url"],
+.megv-mg-row input[type="text"],
+.megv-mg-row select {
+	display: block;
+	width: 100%;
+	max-width: 32em;
+}
+
+.megv-mg-row input.megv-mg-short {
+	display: block;
+	max-width: 12em;
+}
+
+.megv-mg-name {
+	overflow-wrap: anywhere;
+}
+
+.megv-mg-error {
+	display: block;
+	color: #b32d2e;
+}

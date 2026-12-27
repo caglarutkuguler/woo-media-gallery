@@ -1,0 +1,13 @@
+.megv-mg-hover-layer {
+	position: absolute;
+	z-index: 1;
+	margin: 0 !important;
+	object-fit: cover;
+	pointer-events: none;
+}
+
+@media (hover: none) {
+	.megv-mg-hover-layer {
+		display: none;
+	}
+}

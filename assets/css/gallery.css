@@ -1,0 +1,206 @@
+/* MEG Product Video & Media Gallery: media buttons and the player laid over the gallery picture. */
+.megv-mg {
+	clear: both;
+	min-width: 0;
+	max-width: 100%;
+	margin: 8px 0;
+}
+
+.megv-mg[hidden],
+.megv-mg__item[hidden] {
+	display: none !important;
+}
+
+.woocommerce .megv-mg ul.megv-mg__list,
+.megv-mg ul.megv-mg__list,
+.megv-mg__list {
+	display: flex;
+	gap: 8px;
+	margin: 0;
+	padding: 4px;
+	list-style: none;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+}
+
+.megv-mg__list > li {
+	flex: 0 0 auto;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.megv-mg button.megv-mg__tile {
+	position: relative;
+	display: block;
+	width: 72px;
+	height: 72px;
+	min-width: 0;
+	min-height: 0;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	background: #000;
+	/* The dark fill stops inside the border, so that the border of the open entry stands out. */
+	background-clip: padding-box;
+	border: 2px solid transparent;
+	border-radius: 4px;
+	box-shadow: none;
+	cursor: pointer;
+}
+
+.megv-mg button.megv-mg__tile img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	object-fit: cover;
+	opacity: 0.75;
+}
+
+.megv-mg button.megv-mg__tile[aria-pressed="true"] {
+	border-color: currentColor;
+}
+
+.megv-mg button.megv-mg__tile,
+.megv-mg button.megv-mg__tile:hover,
+.megv-mg button.megv-mg__tile:focus {
+	background-color: #000;
+	background-clip: padding-box;
+}
+
+.megv-mg button.megv-mg__tile:focus-visible,
+.megv-mg-stage button:focus-visible,
+.megv-mg-stage input:focus-visible,
+.megv-mg-stage a:focus-visible,
+.megv-mg-spin:focus-visible {
+	outline: 3px solid #2271b1;
+	outline-offset: -3px;
+}
+
+.megv-mg__badge {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	background: rgba(0, 0, 0, 0.72);
+	border-radius: 50%;
+	color: #fff;
+	font: 700 11px/1 sans-serif;
+}
+
+.megv-mg__play {
+	width: 0;
+	height: 0;
+	margin-left: 3px;
+	border-style: solid;
+	border-width: 7px 0 7px 11px;
+	border-color: transparent transparent transparent #fff;
+}
+
+.megv-mg-stage {
+	position: absolute;
+	z-index: 100;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	background: #111;
+	color: #fff;
+}
+
+.megv-mg-stage--static {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	/* In a theme without a product gallery the player is as wide as the column; keep it on screen. */
+	min-height: 220px;
+	max-height: 80vh;
+	margin-bottom: 8px;
+}
+
+.megv-mg-stage__body {
+	position: relative;
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 0;
+}
+
+.megv-mg-stage__bar {
+	display: flex;
+	flex: 0 0 auto;
+	justify-content: flex-end;
+}
+
+.megv-mg-stage button.megv-mg-close,
+.megv-mg-stage button.megv-mg-go {
+	min-width: 44px;
+	min-height: 44px;
+	margin: 0;
+	padding: 8px 16px;
+	background: #fff;
+	border: 0;
+	border-radius: 4px;
+	color: #111;
+	line-height: 1.2;
+	cursor: pointer;
+}
+
+.megv-mg-stage__body > video,
+.megv-mg-stage__body > iframe {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	border: 0;
+	object-fit: contain;
+}
+
+.megv-mg-note {
+	margin: 0;
+	padding: 12px;
+	text-align: center;
+}
+
+.megv-mg-note a {
+	color: #fff;
+	text-decoration: underline;
+}
+
+.megv-mg-spin {
+	flex: 1 1 auto;
+	align-self: stretch;
+	min-height: 0;
+	background: #fff;
+	cursor: grab;
+	touch-action: pan-y;
+	user-select: none;
+}
+
+.megv-mg-spin:active {
+	cursor: grabbing;
+}
+
+.megv-mg-spin img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	object-fit: contain;
+	pointer-events: none;
+}
+
+.megv-mg-stage input.megv-mg-angle {
+	flex: 0 0 auto;
+	align-self: stretch;
+	height: 44px;
+	margin: 0 12px;
+}

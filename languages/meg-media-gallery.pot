@@ -1,0 +1,359 @@
+# Copyright (C) 2026 MEG Venture
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Product Video & Media Gallery for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-media-gallery\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-27T09:59:38+03:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: meg-media-gallery\n"
+
+#. Plugin Name of the plugin
+#: meg-media-gallery.php
+msgid "MEG Product Video & Media Gallery for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-media-gallery.php
+msgid "Adds uploaded videos, click-to-load YouTube and Vimeo videos and 360° views to the product gallery, also per variation, with an optional hover preview in product lists."
+msgstr ""
+
+#. Author of the plugin
+#: meg-media-gallery.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-media-gallery.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-admin.php:35
+msgid "Video & 360° views"
+msgstr ""
+
+#: includes/class-admin.php:59
+msgid "Choose a video"
+msgstr ""
+
+#: includes/class-admin.php:60
+msgid "Choose a poster image"
+msgstr ""
+
+#: includes/class-admin.php:61
+msgid "Choose a captions file (.vtt)"
+msgstr ""
+
+#: includes/class-admin.php:62
+msgid "Choose the frames of the 360° view"
+msgstr ""
+
+#: includes/class-admin.php:63
+msgid "Use"
+msgstr ""
+
+#: includes/class-admin.php:64
+msgid "This format does not play in all browsers. Use an MP4 or WebM file."
+msgstr ""
+
+#: includes/class-admin.php:65
+#: includes/class-admin.php:320
+msgid "Captions must be a WebVTT file (.vtt)."
+msgstr ""
+
+#: includes/class-admin.php:66
+msgid "Enter the address of one YouTube or Vimeo video."
+msgstr ""
+
+#. translators: %d: number of chosen images.
+#: includes/class-admin.php:67
+#: includes/class-admin.php:176
+#: includes/class-admin.php:223
+msgid "No file chosen"
+msgstr ""
+
+#: includes/class-admin.php:111
+msgid "Product images stay in the \"Product gallery\" box, and variation images in the variation itself. Here you add what goes with them. A variation that has its own entries shows those instead of the product entries."
+msgstr ""
+
+#. translators: %s: file size.
+#: includes/class-admin.php:114
+#, php-format
+msgid "Uploaded videos must be MP4 or WebM. The largest file this site accepts is %s. A 360° view needs 8 to 72 images taken while the product turns, chosen in order."
+msgstr ""
+
+#: includes/class-admin.php:122
+msgid "Add uploaded video"
+msgstr ""
+
+#: includes/class-admin.php:123
+msgid "Add YouTube or Vimeo video"
+msgstr ""
+
+#: includes/class-admin.php:124
+msgid "Add 360° view"
+msgstr ""
+
+#: includes/class-admin.php:160
+msgid "Uploaded video"
+msgstr ""
+
+#: includes/class-admin.php:161
+msgid "YouTube or Vimeo video"
+msgstr ""
+
+#: includes/class-admin.php:162
+#: includes/class-storefront.php:54
+#: includes/class-storefront.php:132
+msgid "360° view"
+msgstr ""
+
+#: includes/class-admin.php:169
+msgid "Video file"
+msgstr ""
+
+#: includes/class-admin.php:171
+msgid "Video address"
+msgstr ""
+
+#: includes/class-admin.php:174
+msgid "Frames"
+msgstr ""
+
+#: includes/class-admin.php:174
+msgid "Choose images"
+msgstr ""
+
+#. translators: %d: number of chosen images.
+#: includes/class-admin.php:176
+#: assets/js/product-box.js:90
+#, php-format,js-format
+msgid "%d image chosen"
+msgid_plural "%d images chosen"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:180
+msgid "Title (optional)"
+msgstr ""
+
+#: includes/class-admin.php:183
+msgid "Poster image (optional, otherwise the product image)"
+msgstr ""
+
+#: includes/class-admin.php:187
+msgid "Captions, WebVTT (optional)"
+msgstr ""
+
+#: includes/class-admin.php:188
+msgid "Captions language code (optional, such as en or de)"
+msgstr ""
+
+#: includes/class-admin.php:192
+msgid "Publication date on YouTube or Vimeo (optional; needed for search engine video data)"
+msgstr ""
+
+#: includes/class-admin.php:196
+msgid "Show for"
+msgstr ""
+
+#: includes/class-admin.php:196
+msgid "The product"
+msgstr ""
+
+#: includes/class-admin.php:205
+msgid "Move up"
+msgstr ""
+
+#: includes/class-admin.php:205
+msgid "Move down"
+msgstr ""
+
+#: includes/class-admin.php:205
+msgid "Remove"
+msgstr ""
+
+#: includes/class-admin.php:222
+msgid "Choose file"
+msgstr ""
+
+#: includes/class-admin.php:224
+msgid "Clear"
+msgstr ""
+
+#. translators: %d: largest number of entries.
+#: includes/class-admin.php:256
+#, php-format
+msgid "A product can have at most %d entries."
+msgstr ""
+
+#. translators: 1: entry number, 2: what is wrong.
+#: includes/class-admin.php:261
+#, php-format
+msgid "Video & 360° entry %1$d was not saved. %2$s"
+msgstr ""
+
+#: includes/class-admin.php:299
+msgid "The entry holds a value that is not valid. Choose the files and the variation again."
+msgstr ""
+
+#: includes/class-admin.php:303
+msgid "The publication date is not a valid past date."
+msgstr ""
+
+#: includes/class-admin.php:307
+msgid "The poster must be an image."
+msgstr ""
+
+#: includes/class-admin.php:312
+msgid "No video file was chosen."
+msgstr ""
+
+#: includes/class-admin.php:316
+msgid "The file is not an MP4 or WebM video."
+msgstr ""
+
+#: includes/class-admin.php:327
+msgid "The address is not one YouTube or Vimeo video."
+msgstr ""
+
+#: includes/class-admin.php:334
+msgid "A 360° view needs 8 to 72 images."
+msgstr ""
+
+#: includes/class-admin.php:341
+msgid "Every frame of a 360° view must be an image."
+msgstr ""
+
+#: includes/class-admin.php:348
+msgid "Unknown entry type."
+msgstr ""
+
+#: includes/class-settings.php:35
+#: includes/class-settings.php:56
+msgid "Video & 360°"
+msgstr ""
+
+#: includes/class-settings.php:57
+msgid "Add videos and 360° views on the product edit screen, in the \"Video & 360° views\" box."
+msgstr ""
+
+#: includes/class-settings.php:62
+msgid "Preview in product lists"
+msgstr ""
+
+#: includes/class-settings.php:63
+msgid "Shown while the mouse is over a product. Touch screens keep the normal picture."
+msgstr ""
+
+#: includes/class-settings.php:66
+msgid "Off"
+msgstr ""
+
+#: includes/class-settings.php:67
+msgid "First gallery image"
+msgstr ""
+
+#: includes/class-settings.php:68
+msgid "Uploaded video, or the first gallery image"
+msgstr ""
+
+#: includes/class-settings.php:74
+msgid "YouTube and Vimeo"
+msgstr ""
+
+#: includes/class-settings.php:75
+msgid "Show a privacy note and ask for a second click before the video is loaded"
+msgstr ""
+
+#: includes/class-settings.php:81
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-settings.php:82
+msgid "Delete the settings and product media lists when the plugin is deleted (files stay in the media library)"
+msgstr ""
+
+#: includes/class-settings.php:99
+msgid "Settings"
+msgstr ""
+
+#: includes/class-storefront.php:52
+msgid "Close"
+msgstr ""
+
+#: includes/class-storefront.php:53
+#: includes/class-storefront.php:136
+msgid "Video"
+msgstr ""
+
+#. translators: %s: video site name, YouTube or Vimeo.
+#: includes/class-storefront.php:56
+#, php-format
+msgid "This video is loaded from %s. The site receives your IP address when you play it."
+msgstr ""
+
+#. translators: %s: video title.
+#: includes/class-storefront.php:57
+#: includes/class-storefront.php:138
+msgid "Play video"
+msgstr ""
+
+#: includes/class-storefront.php:58
+msgid "This video cannot be played in your browser."
+msgstr ""
+
+#: includes/class-storefront.php:59
+msgid "Open the video file"
+msgstr ""
+
+#: includes/class-storefront.php:60
+msgid "Rotate the product. Drag, or use the arrow keys."
+msgstr ""
+
+#: includes/class-storefront.php:61
+msgid "Viewing angle"
+msgstr ""
+
+#: includes/class-storefront.php:62
+msgid "Loading the 360° view…"
+msgstr ""
+
+#: includes/class-storefront.php:63
+msgid "The 360° view could not be loaded."
+msgstr ""
+
+#: includes/class-storefront.php:64
+msgid "Captions"
+msgstr ""
+
+#: includes/class-storefront.php:128
+msgid "Product videos and 360° views"
+msgstr ""
+
+#. translators: %s: title of the view.
+#: includes/class-storefront.php:134
+msgid "Open the 360° view"
+msgstr ""
+
+#. translators: %s: title of the view.
+#: includes/class-storefront.php:134
+#, php-format
+msgid "Open the 360° view: %s"
+msgstr ""
+
+#. translators: %s: video title.
+#: includes/class-storefront.php:138
+#, php-format
+msgid "Play video: %s"
+msgstr ""
+
+#: meg-media-gallery.php:94
+msgid "MEG Product Video & Media Gallery for WooCommerce needs WooCommerce to be installed and active."
+msgstr ""
